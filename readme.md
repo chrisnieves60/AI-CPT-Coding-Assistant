@@ -1,4 +1,4 @@
-# CPT Coding AI Assistant (Local Demo)
+# CPT Coding AI Assistant
 
 A lightweight, end-to-end **agentic AI coding assistant** that takes a clinical encounter from a React frontend, runs tool-using LLM logic against a local CPT/HCPCS CSV lookup, and returns structured coding results.
 
